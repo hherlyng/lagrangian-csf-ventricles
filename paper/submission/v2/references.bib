@@ -70,12 +70,14 @@
     author = {Fabián Duarte and Raúl Gormaz and Srinivasan Natesan}
 }
 
-@misc{Scovazzi2007LectureNotes,
-    author = {Scovazzi, Guglielmo and Hughes, Thomas},
-    year = {2007},
-    month = {01},
-    pages = {},
-    title = {Lecture Notes on Continuum Mechanics on Arbitrary Moving Domains}
+@techreport{Scovazzi2007LectureNotes,
+    author = {Scovazzi, Guglielmo and Hughes, Thomas J. R.},
+    title = {Lecture Notes on Continuum Mechanics on Arbitrary Moving Domains},
+    institution = {Sandia National Laboratories},
+    address = {Albuquerque, NM},
+    type = {Technical Report},
+    number = {SAND2007-6312P},
+    year = {2007}
 }
 
 @article{newmark1959method,
@@ -239,16 +241,17 @@
     publisher={Elsevier}
 }
 
-@misc{Czosnyka2004CerebrospinalDynamics,
+@article{Czosnyka2004CerebrospinalDynamics,
     title = {{Cerebrospinal fluid dynamics}},
-    year = {2004},
-    booktitle = {Physiological Measurement},
     author = {Czosnyka, Marek and Czosnyka, Zofia and Momjian, Shahan and Pickard, John D.},
-    number = {5},
+    journal = {Physiological Measurement},
+    year = {2004},
     volume = {25},
+    number = {5},
+    pages = {R51--R76},
     publisher = {Institute of Physics Publishing},
     doi = {10.1088/0967-3334/25/5/R01},
-    issn = {09673334},
+    issn = {0967-3334},
     pmid = {15535175},
     keywords = {Cerebral blood flow, Cerebrospinal fluid, Hydrocephalus, Intracranial pressure, Shunt}
 }
@@ -709,12 +712,15 @@
     publisher={Elsevier}
 }
 
-@misc{huff2017neuroanatomy,
-	Title = {Neuroanatomy, Cerebrospinal Fluid},
-	Author = {Margetis, Konstantinos and Weisbrod, Luke J. and Weisbrod, Luke J. and Launico, Marjorie V.},
-	Publisher = {StatPearls Publishing, Treasure Island (FL)},
-	Year = {2026},
-	URL = {http://europepmc.org/books/NBK470578},
+@incollection{huff2017neuroanatomy,
+    title = {Neuroanatomy, Cerebrospinal Fluid},
+    author = {Huff, Trevor and Tadi, Prasanna and Weisbrod, Luke J. and Varacallo, Matthew},
+    booktitle = {StatPearls [Internet]},
+    publisher = {StatPearls Publishing},
+    address = {Treasure Island (FL)},
+    year = {2025},
+    note = {NCBI Bookshelf ID: NBK470578, PMID: 29262203},
+    url = {https://europepmc.org/article/nbk/nbk470578}
 }
 
 
@@ -993,9 +999,14 @@
 }
 
 @misc{baratta2023dolfinx,
-    title={DOLFINx: the next generation FEniCS problem solving environment},
-    author={Baratta, Igor A and Dean, Joseph P and Dokken, J{\o}rgen S and Habera, Michal and HALE, Jack and Richardson, Chris N and Rognes, Marie E and Scroggs, Matthew W and Sime, Nathan and Wells, Garth N},
-    year={2023}
+    title = {{DOLFINx}: the next generation {FEniCS} problem solving environment},
+    author = {Baratta, Igor A. and Dean, Joseph P. and Dokken, J{\o}rgen S. and Habera, Michal and Hale, Jack S. and Richardson, Chris N. and Rognes, Marie E. and Scroggs, Matthew W. and Sime, Nathan and Wells, Garth N.},
+    howpublished = {Preprint, Zenodo},
+    publisher = {Zenodo},
+    month = dec,
+    year = {2023},
+    doi = {10.5281/zenodo.10447666},
+    url = {https://doi.org/10.5281/zenodo.10447666}
 }
 
 @incollection{Amestoy2011Mumps,
@@ -1041,13 +1052,15 @@
 }
 
 @article{Soderstrom2025,
-	author = {S{\"o}derstr{\"o}m, Pontus and Bj{\"o}rnfot, Cecilia and Andersson, Britt M. and Malm, Jan and Eklund, Anders and W{\r a}hlin, Anders},
-	title = {{fMRI-Based CSF Flow Quantification Identifies Cardiac Pulsatility as the Dominant Driver Over Respiratory and Slow Vasomotion Cycles}},
-	elocation-id = {2025.06.10.658005},
-	year = {2025},
-	doi = {10.1101/2025.06.10.658005},
-	publisher = {Cold Spring Harbor Laboratory},
-	journal = {bioRxiv}
+    author = {S{\"o}derstr{\"o}m, Pontus and Bj{\"o}rnfot, Cecilia and Andersson, Britt M. and Malm, Jan and Eklund, Anders and W{\r a}hlin, Anders},
+    title = {Quantifying Cardiac, Respiratory, and Low Frequency Components of {CSF} Motion From {fMRI} Inflow Effects},
+    journal = {Magnetic Resonance in Medicine},
+    year = {2026},
+    volume = {96},
+    number = {4},
+    pages = {1916--1928},
+    doi = {10.1002/mrm.70438},
+    publisher = {Wiley}
 }
 
 @article{miyajima2015evaluation,
@@ -1061,14 +1074,16 @@
     publisher={The Japan Neurosurgical Society}
 }
 
-@article {Neumaier2025,
+@article{Neumaier2025,
     author = {Neumaier, Viktor and Bonhoeffer, Moritz and Thalhammer, Melissa and Schulz, Julia and Hoffmann, Gabriel and Zimmermann, Juliana and Brandl, Felix and Brendel, Matthias and Yakushev, Igor and Priller, Josef and Kirschke, Jan and Preibisch, Christine and Zott, Benedikt and Sorg, Christian},
     title = {Cerebrospinal fluid flow and clearance driven by lateral ventricle volume oscillations},
+    journal = {bioRxiv},
+    note = {Preprint},
     elocation-id = {2025.10.20.683529},
+    month = oct,
     year = {2025},
     doi = {10.1101/2025.10.20.683529},
-    publisher = {Cold Spring Harbor Laboratory},
-    journal = {bioRxiv}
+    publisher = {Cold Spring Harbor Laboratory}
 }
 
 @article{shadden2006lagrangian,
@@ -1156,16 +1171,14 @@
 }
 
 @misc{zenodoArchive,
-  author       = {Herlyng, Halvor and
-                  Shadden, Shawn},
-  title        = {{Software and data for "Characterization of
-                   coherent flow structures in brain ventricles"
-                  }},
-  month        = mar,
-  year         = 2026,
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.18929148},
-  url          = {https://doi.org/10.5281/zenodo.18929148},
+    author = {Herlyng, Halvor and Shadden, Shawn},
+    title = {{Software and data for ``Characterization of coherent flow structures in brain ventricles''}},
+    howpublished = {Zenodo, version v1},
+    publisher = {Zenodo},
+    month = mar,
+    year = {2026},
+    doi = {10.5281/zenodo.18929148},
+    url = {https://doi.org/10.5281/zenodo.18929148}
 }
 
 @article{mazzucato2010well,
